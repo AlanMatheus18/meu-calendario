@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calendário de Agendamento</title>
+    <script>
+      // AQUI ESTÁ A CORREÇÃO: Usamos 'window.' para garantir que a variável seja global
+      window.__firebase_config = JSON.stringify({
+        apiKey: "AIzaSyArwM8YCzz77TkFesGan9nWkELbpXQ4dmQ",
+        authDomain: "meu-calendario-agendamentos.firebaseapp.com",
+        projectId: "meu-calendario-agendamentos",
+        storageBucket: "meu-calendario-agendamentos.firebasestorage.app",
+        messagingSenderId: "829629296925",
+        appId: "1:829629296925:web:30fbde6aa9c89653db31f4",
+        measurementId: "G-951DXGN01J"
+      });
+
+      window.__app_id = 'meu-calendario-app';
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+
